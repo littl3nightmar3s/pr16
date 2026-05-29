@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>560</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #FFB347;
+    border-radius: 20px;
+    font: bold 14pt;
+    color: white;
+    padding: 10px;
+}
+QPushButton:pressed {
+    background-color: #FF8C00;
+}</string>
+   </property>
+   <widget class="QPushButton" name="pet_button">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>540</y>
+      <width>161</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Погладь меня</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="count_label">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>191</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #FF8C00;
+font: 12pt &quot;Comic Sans MS&quot;;
+</string>
+    </property>
+    <property name="text">
+     <string>Поглаживаний: 0</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="fact_label">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>90</y>
+      <width>411</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #FF8C00;
+font: 12pt &quot;Comic Sans MS&quot;;
+</string>
+    </property>
+    <property name="text">
+     <string>Тут будут факты о котиках</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="info_label">
+    <property name="geometry">
+     <rect>
+      <x>210</x>
+      <y>10</y>
+      <width>321</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: #FF8C00;
+font: 12pt &quot;Comic Sans MS&quot;;
+</string>
+    </property>
+    <property name="text">
+     <string>До следующего факта: 10</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="cat_image">
+    <property name="geometry">
+     <rect>
+      <x>60</x>
+      <y>160</y>
+      <width>411</width>
+      <height>361</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>cat1.png</pixmap>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
